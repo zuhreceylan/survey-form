@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading Habits Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="title" >Reading Habits Survey Form</h1>                  
+<p id="description">
+  Please fill out this survey about your reading habits. Your feedback helps us understand how people enjoy books and libraries.
+</p>
+<form id="survey-form">
+  <label  class="questions" for="name" id="name-label">Name:</label>
+  <input  type="text" id="name" name="name" placeholder="Enter your name" required class="answers" >
+  <label class="questions" for="email" id="email-label">Email:</label>
+  <input type="email" id="email" name="email" placeholder="Enter your Email" required class="answers" >
+  <label class="questions" for="number" id="number-label">Age:</label>
+  <input type="number" id="number" name="number" placeholder="Enter your Age" min="1" max="100" required class="answers">
+  <label class="questions" for="dropdown" >How often do you read books?</label>
+  
+  <select class="answers" id="dropdown" name="reading-frequency" required>
+    <option disabled selected value>Select an option</option>
+    <option  value="student"> Daily</option>
+    <option   value="teacher">A few times a week</option>
+    <option  value="other">A few times a month</option>
+    <option value="rarely">Rarely</option>
+  </select>  
+   <div> 
+  <label class="questions">What is your preferred book format?</label>
+  </div>
+  <div>
+  <input type="radio" id="paperback" name="book-format" value="paperback" required >
+  <label  for="paperback">Paperback</label>
+  </div>
+  <div>
+  <input type="radio" id="ebook" name="book-format" value="ebook">
+  <label for="ebook">E-Book</label>
+  </div>
+  <div>
+  <input type="radio" id="audiobook" name="book-format" value="audiobook">
+  <label for="audiobook">Audiobook</label>
+</div>
+<div>
+  <label class="questions">Which genres do you enjoy?</label>
+
+  <div class="checkbox-group">
+    <input type="checkbox" id="fiction" name="genres" value="fiction" class="answers">
+    <label  for="fiction">Fiction</label>
+  </div>
+
+  <div class="checkbox-group">
+    <input type="checkbox" id="fantasy" name="genres" value="fantasy" class="answers">
+    <label for="fantasy">Fantasy</label>
+  </div>
+
+  <div class="checkbox-group">
+    <input type="checkbox" id="nonfiction" name="genres" value="nonfiction" class="answers">
+    <label for="nonfiction">Non-Fiction</label>
+  </div>
+   <div class="checkbox-group">
+      <input type="checkbox" id="mystery" name="genres" value="mystery">
+      <label for="mystery">Mystery</label>
+    </div>
+</div>
+  <label class="questions" for="comments">Additional Comments:</label>
+  <textarea class="comment" id="comments" name="comments" placeholder="Enter your comments here" rows="4" cols="50"></textarea>
+   <div>
+  <button type="submit" id="submit">Submit</button>
+  </div>
+  </form>
+</body>
+</html>
